@@ -13,8 +13,13 @@ Aplikacja okienkowa w Pythonie do przeliczania jednostek. Wpisujesz wartość z 
 -graficzny interfejs
 
 # Obsługiwane jednostki
+
 Kategoria	Jednostki
+
 Ciśnienie	atm, bar, hPa, N/m2, mmHg, psi
+
 Masa	kg, g, ct (karat), gr (gran), lb, oz
+
 Objętość	l, gal, m3, barylka, floz
+
 Długość	m, km, cm, mm, ft, in, mil (mila)

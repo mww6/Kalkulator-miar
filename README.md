@@ -3,9 +3,13 @@ Aplikacja okienkowa w Pythonie do przeliczania jednostek. Wpisujesz wartość z 
 
 # Funkcje
 -automatyczne rozpoznawanie jednostki i kategorii
+
 -obsługa przecinka i kropki w liczbach
+
 -komunikaty o błędach (brak liczby, brak jednostki, nieznana jednostka)
+
 -lista obsługiwanych jednostek
+
 -graficzny interfejs
 
 # Obsługiwane jednostki
